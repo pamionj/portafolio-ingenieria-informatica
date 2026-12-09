@@ -18,6 +18,15 @@ Para habilitarlo, configurar una vez en **Settings > Secrets and variables > Act
 
 Direct Upload admite CI con Wrangler, pero no se convierte en la integración Git nativa del panel. [Guía oficial](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/).
 
+### Seguridad del despliegue
+
+- Todas las Actions de verificación y publicación están fijadas a SHA completos contrastados con los repositorios oficiales. Las Actions de GitHub utilizadas tienen firmas verificadas; el commit oficial de `cloudflare/wrangler-action` no está firmado. La fijación evita que se cambie el código ejecutado moviendo una etiqueta como `v4`; no sustituye la revisión del código ni garantiza que no existan vulnerabilidades.
+- Wrangler está fijado a `4.172.1`, la versión usada en la primera publicación automática verificada.
+- Compilación y despliegue usan runners separados. El job de compilación no recibe secretos de Cloudflare. El job de despliegue descarga el artefacto de la misma ejecución y no instala ni ejecuta las dependencias del portafolio.
+- El checkout no conserva credenciales Git y los permisos de `GITHUB_TOKEN` siguen limitados a lectura del contenido.
+- La publicación solo se ejecuta desde `main`. El flujo de trabajo para nuevos cambios es rama, pull request, comprobación `build` aprobada y fusión a `main`. No se exige aprobación de otra persona porque el repositorio tiene un único mantenedor.
+- El token de Cloudflare con `Pages: Edit` y alcance de cuenta sigue pudiendo modificar otros proyectos Pages de esa cuenta. Separar proyectos personales y de clientes en cuentas distintas reduce ese alcance; esta configuración no migra ni cambia la cuenta de biomagnetismo.
+
 ### Alternativa: integración Git nativa para un proyecto nuevo
 
 1. Crear un repositorio en `pamionj` con este proyecto y su `package-lock.json`.
