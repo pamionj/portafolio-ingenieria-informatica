@@ -2,7 +2,7 @@
 
 Portafolio personal con Astro y TypeScript, diseñado desde cero. Azul medianoche, tipografías locales, navegación lateral en escritorio y menú modal en móvil. Sin React en el cliente ni servicios externos para renderizar el contenido.
 
-Publicado: **https://pabloamion-portfolio.pages.dev/**. Alojado en Cloudflare Pages mediante Direct Upload; GitHub Actions preparado para futuras versiones. [Guía de publicación](deployment/README.md).
+Publicado: **https://pabloamion-portfolio.pages.dev/**. Alojado en Cloudflare Pages mediante Direct Upload y publicación automática desde `main` con GitHub Actions y Wrangler. [Guía de publicación](deployment/README.md).
 
 ![Portafolio publicado](docs/preview-desktop.jpg)
 
@@ -37,7 +37,7 @@ Salida publicable: `dist/`. Las pruebas de integración comprueban referencias, 
 - `public/PabloAmion_CV.pdf`: CV proporcionado por el propietario.
 - `public/_headers`: cabeceras para Cloudflare Pages.
 
-Contenido basado en el CV y README públicos consultados el 21 de octubre de 2026. Se mantiene **último semestre de Ingeniería Informática**; no se atribuye un título ya obtenido. Los 48.000+ registros corresponden al CV de la implementación institucional. La demo pública usa datos sintéticos y su volumen puede diferir.
+El contenido original del sitio se basó en el CV y README públicos consultados el 21 de octubre de 2026. El CV descargable se actualizó el 9 de diciembre de 2026: indica **egresado de Ingeniería Informática, con defensa de título aprobada**, según confirmación del propietario. Los 48.000+ registros corresponden al CV de la implementación institucional. La demo pública usa datos sintéticos y su volumen puede diferir.
 
 Se distinguen casos reales, demos y laboratorios. Las visuales de las cards son esquemas e interpretaciones, no capturas de los productos. No se exponen datos institucionales ni porcentajes de mejora sin evidencia. El resultado de ML se contextualiza en su test sintético.
 
