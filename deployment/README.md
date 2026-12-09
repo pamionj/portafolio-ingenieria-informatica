@@ -10,7 +10,9 @@ Cloudflare Pages: `pabloamion-portfolio`, modalidad **Direct Upload**. Última p
 
 El primer paquete se publica mediante Direct Upload. Para actualizar, compilar, ejecutar las pruebas y subir el contenido de `dist/` al mismo proyecto. No crear otro proyecto para cada versión.
 
-Está preparado `.github/workflows/deploy.yml` para publicar mediante GitHub Actions con Wrangler. Se ejecuta manualmente sobre `main`, después de verificar y compilar. Requiere los secretos `CLOUDFLARE_API_TOKEN` (permiso limitado a Pages) y `CLOUDFLARE_ACCOUNT_ID` configurados por el propietario; no deben incluirse en archivos ni mensajes. La variable de repositorio `SITE_URL` controla la URL canónica y usa Pages como valor inicial. El workflow está preparado, no ejecutado ni autenticado.
+Está preparado `.github/workflows/deploy.yml` para publicar mediante GitHub Actions con Wrangler en el proyecto existente. Se ejecuta automáticamente al subir a `main` cambios de código, archivos públicos (incluido `public/PabloAmion_CV.pdf`), dependencias, configuración o el propio workflow. También permite ejecución manual desde Actions. Antes de publicar ejecuta la comprobación de tipos, la compilación y las pruebas.
+
+Para habilitarlo, configurar una vez en **Settings > Secrets and variables > Actions** los secretos `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`. El token requiere **Account > Cloudflare Pages > Edit**, limitado a la cuenta que aloja `pabloamion-portfolio`. No incluir sus valores en archivos, commits ni mensajes. El workflow comprueba que existan ambos secretos y se detiene con un error claro si falta alguno. La variable de repositorio `SITE_URL` controla la URL canónica y usa Pages como valor inicial. Ambos secretos están configurados en el repositorio.
 
 Direct Upload admite CI con Wrangler, pero no se convierte en la integración Git nativa del panel. [Guía oficial](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/).
 
