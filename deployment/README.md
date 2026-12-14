@@ -4,9 +4,9 @@ Preparado para Cloudflare Pages (plan gratuito), con HTML estático generado por
 
 ## Proyecto creado
 
-Cloudflare Pages: `pabloamion-portfolio`, modalidad **Direct Upload**, con publicación automática mediante GitHub Actions y Wrangler. Última publicación verificada el 9 de diciembre de 2026: **https://pabloamion-portfolio.pages.dev/**. [Despliegue y comprobaciones completados](https://github.com/pamionj/portafolio-ingenieria-informatica/actions/runs/48430309269).
+Cloudflare Pages: `pabloamion-portfolio`, modalidad **Direct Upload**, con publicación automática mediante GitHub Actions y Wrangler: **https://pabloamion-portfolio.pages.dev/**. [Primera publicación automática verificada, el 9 de diciembre de 2026](https://github.com/pamionj/portafolio-ingenieria-informatica/actions/runs/48430309269).
 
-El PDF público `PabloAmion_CV.pdf` coincide byte a byte con el aprobado (SHA-256 `c9d067e86e3d3607372b8e422f82fee83c6156dacdcfdf5f2760778cffdcee5c`); los cuatro enlaces de descarga apuntan a ese archivo y se verificó su respuesta HTTP 200.
+El PDF público `PabloAmion_CV.pdf` corresponde al CV general actualizado el 14 de diciembre de 2026, exportado desde el Word revisado por su autor. Conserva dos páginas, texto extraíble y diez enlaces activos. SHA-256: `ca524358ab6be6f5be3632dcfc21917fe04f80dfaca22f32633ec978cf068b04`. Los cuatro botones de descarga conservan la ruta `/PabloAmion_CV.pdf`; después de cada publicación se comprueba que la descarga pública coincida byte a byte con este archivo.
 
 ## Actualizaciones en Cloudflare Pages
 
