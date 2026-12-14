@@ -4,6 +4,10 @@ export const profile = {
   github: 'https://github.com/pamionj',
   linkedin: 'https://www.linkedin.com/in/pamionj',
   location: 'Santiago, Chile',
+  headline: 'Ingeniero Informático | Desarrollo, Datos y Automatización',
+  summary: 'Egresado de Ingeniería Informática, con experiencia en desarrollo fullstack, soporte TI, integración de sistemas y procesamiento de datos. Desarrollé una plataforma ETL implementada en producción que consolida más de 48.000 registros, con gobernanza de datos, trazabilidad y automatización de reportes.',
+  approach: 'Trabajo con Python, SQL, Java/Spring Boot, APIs REST y bases de datos relacionales y NoSQL. Utilizo IA generativa y agentes de programación para desarrollar software y automatizar tareas.',
+  education: 'Analista Programador · Egresado de Ingeniería Informática en INACAP, con defensa de título aprobada con distinción.',
 };
 
 export const navigation = [
@@ -116,13 +120,41 @@ export const projects: Project[] = [
 
 export const capabilities = [
   { icon: 'code', number: '01', title: 'Desarrollo web & fullstack', text: 'Interfaces que se entienden. Sistemas que se sostienen.', items: ['Sitios responsive y SEO técnico', 'Aplicaciones con React y Next.js', 'APIs REST y bases de datos'] },
-  { icon: 'spark', number: '02', title: 'Datos, automatización & IA', text: 'Menos tareas repetitivas. Más información útil.', items: ['Pipelines ETL y calidad de datos', 'Dashboards y reportes automatizados', 'Integración de LLMs y flujos RAG'] },
-  { icon: 'shield', number: '03', title: 'Soporte TI & calidad', text: 'La operación también es parte de la ingeniería.', items: ['Diagnóstico y soporte remoto', 'Configuración y despliegue de equipos', 'Pruebas automatizadas y documentación'] },
+  { icon: 'spark', number: '02', title: 'Datos, automatización & IA', text: 'Menos tareas repetitivas. Más información útil.', items: ['Pipelines ETL y calidad de datos', 'Dashboards y reportes automatizados', 'Integración de LLMs, agentes y RAG'] },
+  { icon: 'shield', number: '03', title: 'Soporte TI & calidad', text: 'La operación también es parte de la ingeniería.', items: ['Soporte nivel 2 a usuarios y jefaturas', 'Configuración y despliegue de equipos', 'Pruebas automatizadas y documentación'] },
 ];
 
 export const stack = [
-  { title: 'Backend & datos', icon: 'database', text: 'El núcleo de mi trabajo.', skills: ['Python', 'FastAPI', 'Java', 'Spring Boot', 'SQL', 'PostgreSQL', 'SQLite', 'Pandas'] },
-  { title: 'Frontend & experiencia', icon: 'code', text: 'De la lógica a la interfaz.', skills: ['TypeScript', 'React', 'Next.js', 'HTML / CSS', 'Tailwind CSS', 'Bootstrap'] },
-  { title: 'IA & automatización', icon: 'spark', text: 'Tecnología aplicada a problemas reales.', skills: ['LLMs', 'RAG', 'PyTorch', 'Selenium', 'Streamlit', 'Plotly'] },
-  { title: 'Herramientas & entrega', icon: 'terminal', text: 'Construir, probar y mantener.', skills: ['Git / GitHub', 'Docker', 'Linux', 'Postman', 'TestNG', 'GitHub Actions'] },
+  {
+    title: 'Backend & bases de datos', icon: 'database', text: 'APIs, integración y persistencia.',
+    skills: ['Python', 'SQL', 'Java', 'Spring Boot', 'FastAPI', 'Node.js', 'APIs REST', 'Arquitectura en capas', 'PostgreSQL', 'SQLite', 'MongoDB', 'Cloud Firestore (Firebase)', 'Neon', 'Supabase', 'Índices y transacciones'],
+  },
+  {
+    title: 'Frontend & fullstack', icon: 'code', text: 'De la lógica a la interfaz.',
+    skills: ['JavaScript', 'TypeScript', 'React', 'Next.js', 'HTML / CSS', 'Tailwind CSS', 'Bootstrap'],
+  },
+  {
+    title: 'Datos & automatización', icon: 'chart', text: 'Preparar datos y convertirlos en información útil.',
+    skills: ['pandas', 'NumPy', 'Pipelines ETL', 'Integración multifuente', 'Validación y normalización', 'Deduplicación', 'Conciliación de identidades', 'Cargas idempotentes', 'Streamlit', 'Plotly', 'Power BI', 'Dashboards', 'Google Sheets', 'Python scripting', 'Tareas programadas', 'Logging y reportes'],
+  },
+  {
+    title: 'IA generativa & agentes', icon: 'spark', text: 'Integración de modelos y programación asistida por IA.',
+    skills: ['IA generativa', 'LLMs', 'Harness engineering', 'Programación asistida por IA', 'Agentes de IA', 'RAG', 'Tool calling', 'API de OpenAI', 'API de Hugging Face', 'API de Gemini', 'API de Groq', 'OpenCode', 'Codex', 'Antigravity'],
+  },
+  {
+    title: 'Cloud & despliegue', icon: 'server', text: 'Firebase y Cloudflare; conocimientos en AWS.',
+    skills: ['Firebase Cloud Functions', 'Firebase Hosting', 'Serverless', 'Cloudflare Pages', 'GitHub Actions', 'CI/CD', 'AWS S3', 'AWS EC2', 'AWS Athena', 'AWS SageMaker'],
+  },
+  {
+    title: 'Pruebas & herramientas', icon: 'terminal', text: 'Construir, probar y mantener.',
+    skills: ['Jest', 'React Testing Library', 'Firebase Emulator Suite', 'Selenium', 'TestNG', 'Postman', 'Git / GitHub', 'Docker', 'Linux', 'Windows', 'Microsoft Office'],
+  },
+  {
+    title: 'Soporte TI de nivel 2', icon: 'book', text: 'Atención a usuarios, gerencias y jefaturas.',
+    skills: ['Soporte remoto y presencial', 'Outlook', 'iOS / Android', 'Active Directory', 'ServiceNow', 'Jira', 'Gestión de activos TI'],
+  },
+  {
+    title: 'Seguridad & gobierno de datos', icon: 'shield', text: 'Credenciales, acceso y trazabilidad.',
+    skills: ['Variables de entorno', 'Control de acceso por roles', 'Trazabilidad de fuentes', 'Auditoría', 'Datos sintéticos para demos públicas'],
+  },
 ];
